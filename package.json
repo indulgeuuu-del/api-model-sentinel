@@ -44,7 +44,7 @@
     "url": "https://github.com/indulgeuuu-del/api-model-sentinel/issues"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.1",
     "prettier": "3.10.1"
   }
 }
